@@ -1,0 +1,49 @@
+Timestamp,is_tc1l,weekday_sleep_hrs,weekend_sleep_hrs,weekly_study_hrs,cgpa,all_nighters_30d,bedtime_group,daytime_sleepiness,caffeine_use
+14/12/2026 14:26:01,Yes,7,7,11,3,0,After 2:00 AM,Sometimes,No
+14/12/2026 14:41:06,Yes,7,8,5,3.4,1,12:00 AM - 2:00 AM,Often or Always,Yes
+14/12/2026 14:55:35,Yes,6,6,28,3.5,3,12:00 AM - 2:00 AM,Often or Always,Yes
+15/12/2026 13:50:23,Yes,9,9,10,3.8,1,Before 12:00 AM,Sometimes,Yes
+15/12/2026 15:42:45,Yes,9,9,10,3.87,0,Before 12:00 AM,Sometimes,No
+15/12/2026 18:41:08,Yes,5,10,40,3.8,0,12:00 AM - 2:00 AM,Sometimes,Yes
+16/12/2026 03:01:40,Yes,8,8,15,3.39,0,12:00 AM - 2:00 AM,Rarely or Never,Yes
+16/12/2026 09:53:41,Yes,6.5,8,14.5,3.11,6,Before 12:00 AM,Sometimes,Yes
+16/12/2026 12:21:32,Yes,7,6,10,3.87,10,After 2:00 AM,Sometimes,No
+16/12/2026 21:28:51,Yes,5,7,3,3.5,3,12:00 AM - 2:00 AM,Often or Always,Yes
+16/12/2026 21:52:17,Yes,5,6,17.5,3.05,8,After 2:00 AM,Often or Always,Yes
+16/12/2026 21:56:21,Yes,7,8.5,26,2.86,5,After 2:00 AM,Sometimes,No
+16/12/2026 22:30:01,Yes,7,8,27,3.56,0,12:00 AM - 2:00 AM,Rarely or Never,No
+16/12/2026 22:38:41,Yes,9,10,17,3.17,0,Before 12:00 AM,Sometimes,Yes
+16/12/2026 23:02:00,Yes,7,7,10,2.88,0,12:00 AM - 2:00 AM,Sometimes,Yes
+16/12/2026 23:51:02,Yes,9,11,5,3.18,0,12:00 AM - 2:00 AM,Rarely or Never,Yes
+17/12/2026 01:03:00,Yes,6,7,10,3.34,0,12:00 AM - 2:00 AM,Rarely or Never,No
+17/12/2026 01:33:36,Yes,7,9,15,3.29,1,12:00 AM - 2:00 AM,Rarely or Never,Yes
+17/12/2026 01:57:49,Yes,5,8,13,3.27,0,After 2:00 AM,Sometimes,No
+17/12/2026 08:32:22,Yes,4,5,17,3.6,2,After 2:00 AM,Often or Always,Yes
+17/12/2026 08:47:06,Yes,7,7,9,2.9,1,12:00 AM - 2:00 AM,Sometimes,Yes
+17/12/2026 08:47:39,Yes,7,8,8,2.97,0,12:00 AM - 2:00 AM,Sometimes,Yes
+17/12/2026 08:51:22,Yes,7,10,5,2.88,0,12:00 AM - 2:00 AM,Sometimes,Yes
+17/12/2026 09:07:32,Yes,4,5,3,3.44,0,12:00 AM - 2:00 AM,Often or Always,No
+17/12/2026 09:24:48,Yes,7,8,21,3.07,0,12:00 AM - 2:00 AM,Sometimes,No
+17/12/2026 09:28:33,Yes,5.5,6,16,2.84,3,After 2:00 AM,Sometimes,No
+17/12/2026 09:31:39,Yes,6,8,25,2.81,2,12:00 AM - 2:00 AM,Sometimes,No
+17/12/2026 10:11:01,Yes,7,8,21,3.37,0,After 2:00 AM,Rarely or Never,No
+17/12/2026 10:14:15,Yes,5,7,6,3.01,6,12:00 AM - 2:00 AM,Rarely or Never,Yes
+17/12/2026 10:38:59,Yes,6,6,12.5,3.71,2,12:00 AM - 2:00 AM,Sometimes,Yes
+17/12/2026 10:41:46,Yes,7,8,26,3.6,0,12:00 AM - 2:00 AM,Rarely or Never,No
+17/12/2026 10:42:37,Yes,5,5,11,2.68,2,After 2:00 AM,Often or Always,Yes
+17/12/2026 10:47:00,Yes,7.5,8.5,8.5,3.06,0,Before 12:00 AM,Sometimes,Yes
+17/12/2026 10:58:33,Yes,6,7,16,3.27,2,12:00 AM - 2:00 AM,Sometimes,No
+17/12/2026 11:26:03,Yes,5,7,3,2.6,7,12:00 AM - 2:00 AM,Sometimes,No
+17/12/2026 11:38:57,Yes,6,6,19,2.97,0,12:00 AM - 2:00 AM,Often or Always,Yes
+17/12/2026 11:51:11,Yes,8,9.5,10,3.28,0,Before 12:00 AM,Rarely or Never,No
+17/12/2026 12:03:06,Yes,6.5,7,28,3.69,0,After 2:00 AM,Sometimes,No
+17/12/2026 12:03:42,Yes,7,8,21,3.55,0,Before 12:00 AM,Sometimes,Yes
+17/12/2026 12:36:13,Yes,7.5,7,13,3.09,0,Before 12:00 AM,Sometimes,Yes
+17/12/2026 12:58:58,Yes,6.5,9,40,3.2,1,12:00 AM - 2:00 AM,Often or Always,No
+17/12/2026 13:04:23,Yes,7.5,8.5,5,3.07,1,12:00 AM - 2:00 AM,Sometimes,No
+17/12/2026 13:05:51,Yes,9,11,23,3.15,0,Before 12:00 AM,Often or Always,Yes
+17/12/2026 13:23:07,Yes,6,8,5,3.47,0,Before 12:00 AM,Rarely or Never,Yes
+17/12/2026 13:34:32,Yes,7,8,4,3.12,0,12:00 AM - 2:00 AM,Sometimes,Yes
+17/12/2026 13:42:27,Yes,8,10,23,3.04,0,Before 12:00 AM,Sometimes,Yes
+17/12/2026 14:16:00,Yes,8,11,27,3.25,0,12:00 AM - 2:00 AM,Sometimes,Yes
+17/12/2026 14:33:38,Yes,7,7.5,20,2.55,2,Before 12:00 AM,Sometimes,No

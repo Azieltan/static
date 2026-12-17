@@ -1,0 +1,40 @@
+=================================================================
+CDS6224 Assignment 1 — Data Cleaning & Audit Transcript
+Run Timestamp: 2026-12-17 15:15:52 
+Raw Input: c:\Users\Wing Kit\Degree Sem 3 Nov\Statistical Data Analysis\assignment\data\raw\survey_raw_anonymised.csv 
+Variable Spec: C:/Workspace/01_Academics/05_Degree_Sem3_Nov/Statistical Data Analysis/assignment/scripts/variable_spec.csv 
+=================================================================
+
+[1] Loaded raw dataset: 48 rows x 10 columns
+    Dropped PII/metadata column(s): Timestamp
+    Assigned sequential anonymous respondent_id (R001..R048).
+[2] Eligibility filter (is_tc1l): all 48 respondents confirmed eligible.
+
+[3] Missing Value Audit (Eligible Respondents):
+    is_tc1l              : 0 missing
+    weekday_sleep_hrs    : 0 missing
+    weekend_sleep_hrs    : 0 missing
+    weekly_study_hrs     : 0 missing
+    cgpa                 : 0 missing
+    all_nighters_30d     : 0 missing
+    bedtime_group        : 0 missing
+    daytime_sleepiness   : 0 missing
+    caffeine_use         : 0 missing
+
+[4] Variable Validation & Inconsistency Check:
+    Zero invalid category codes, non-numeric entries, or out-of-range values found.
+
+[5] Exact Analytical Duplicate Check: 0 potential duplicate row(s) detected.
+
+[6] Final Cleaning Summary:
+                                     Metric Count
+                              Raw responses    48
+  Excluded (non-TC1L / invalid eligibility)     0
+                    Duplicate rows detected     0
+                     Duplicate rows removed     0
+           Missing cells (post-eligibility)     0
+ Inconsistent / out-of-range cells resolved     0
+                  Final cleaned sample size    48
+
+Saved cleaned CSV: C:/Workspace/01_Academics/05_Degree_Sem3_Nov/Statistical Data Analysis/assignment/data/cleaned/survey_cleaned.csv 
+Saved audit table: C:/Workspace/01_Academics/05_Degree_Sem3_Nov/Statistical Data Analysis/assignment/output/tables/cleaning_audit_summary.csv 

@@ -1,0 +1,8 @@
+"Metric","Count"
+"Raw responses",48
+"Excluded (non-TC1L / invalid eligibility)",0
+"Duplicate rows detected",0
+"Duplicate rows removed",0
+"Missing cells (post-eligibility)",0
+"Inconsistent / out-of-range cells resolved",0
+"Final cleaned sample size",48

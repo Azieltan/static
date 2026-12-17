@@ -1,0 +1,41 @@
+"Cat_Var","Group","Num_Var","Unit","n","Mean","SD","Min","Q1","Median","Q3","Max","IQR"
+"bedtime_group","12:00 AM - 2:00 AM","weekday_sleep_hrs","hours/night",26,6.5,1.1136,4,6,7,7,9,1
+"bedtime_group","After 2:00 AM","weekday_sleep_hrs","hours/night",10,5.9,1.1255,4,5,6,7,7,2
+"bedtime_group","Before 12:00 AM","weekday_sleep_hrs","hours/night",12,7.7917,1.0544,6,7,7.75,9,9,2
+"bedtime_group","12:00 AM - 2:00 AM","weekend_sleep_hrs","hours/night",26,7.8654,1.4937,5,7,8,8.375,11,1.375
+"bedtime_group","After 2:00 AM","weekend_sleep_hrs","hours/night",10,6.65,1.2483,5,6,6.5,7.75,8.5,1.75
+"bedtime_group","Before 12:00 AM","weekend_sleep_hrs","hours/night",12,8.7917,1.1766,7,8,8.75,9.625,11,1.625
+"bedtime_group","12:00 AM - 2:00 AM","weekly_study_hrs","hours/week",26,14.9038,11.2357,3,5,11.25,24,40,19
+"bedtime_group","After 2:00 AM","weekly_study_hrs","hours/week",10,17.05,6.2913,10,11.5,16.5,20.125,28,8.625
+"bedtime_group","Before 12:00 AM","weekly_study_hrs","hours/week",12,14.5833,6.1231,5,10,13.75,20.25,23,10.25
+"bedtime_group","12:00 AM - 2:00 AM","cgpa","grade points",26,3.2196,0.2992,2.6,2.98,3.225,3.43,3.8,0.45
+"bedtime_group","After 2:00 AM","cgpa","grade points",10,3.223,0.4022,2.68,2.895,3.16,3.5425,3.87,0.6475
+"bedtime_group","Before 12:00 AM","cgpa","grade points",12,3.2617,0.3639,2.55,3.0825,3.16,3.49,3.87,0.4075
+"bedtime_group","12:00 AM - 2:00 AM","all_nighters_30d","nights/month",26,1.1538,1.8481,0,0,0,1.75,7,1.75
+"bedtime_group","After 2:00 AM","all_nighters_30d","nights/month",10,3,3.5901,0,0,2,4.5,10,4.5
+"bedtime_group","Before 12:00 AM","all_nighters_30d","nights/month",12,0.75,1.7645,0,0,0,0.25,6,0.25
+"daytime_sleepiness","Often or Always","weekday_sleep_hrs","hours/night",10,5.75,1.5138,4,5,5.5,6.375,9,1.375
+"daytime_sleepiness","Rarely or Never","weekday_sleep_hrs","hours/night",10,7,1.1547,5,6.25,7,7.75,9,1.5
+"daytime_sleepiness","Sometimes","weekday_sleep_hrs","hours/night",28,6.9286,1.0947,5,6.375,7,7.5,9,1.125
+"daytime_sleepiness","Often or Always","weekend_sleep_hrs","hours/night",10,6.8,1.9889,5,5.25,6,7.75,11,2.5
+"daytime_sleepiness","Rarely or Never","weekend_sleep_hrs","hours/night",10,8.35,1.203,7,8,8,8.75,11,0.75
+"daytime_sleepiness","Sometimes","weekend_sleep_hrs","hours/night",28,8.0357,1.3189,6,7,8,8.625,11,1.625
+"daytime_sleepiness","Often or Always","weekly_study_hrs","hours/week",10,16.65,11.837,3,6.5,17.25,22,40,15.5
+"daytime_sleepiness","Rarely or Never","weekly_study_hrs","hours/week",10,14,8.3133,5,7,12.5,19.5,27,12.5
+"daytime_sleepiness","Sometimes","weekly_study_hrs","hours/week",28,15.2321,8.7077,3,9.75,13,21,40,11.25
+"daytime_sleepiness","Often or Always","cgpa","grade points",10,3.249,0.291,2.68,3.075,3.3,3.485,3.6,0.41
+"daytime_sleepiness","Rarely or Never","cgpa","grade points",10,3.349,0.1751,3.01,3.2825,3.355,3.45,3.6,0.1675
+"daytime_sleepiness","Sometimes","cgpa","grade points",28,3.1821,0.3809,2.55,2.895,3.08,3.34,3.87,0.445
+"daytime_sleepiness","Often or Always","all_nighters_30d","nights/month",10,2,2.4037,0,0.25,1.5,2.75,8,2.5
+"daytime_sleepiness","Rarely or Never","all_nighters_30d","nights/month",10,0.7,1.8886,0,0,0,0,6,0
+"daytime_sleepiness","Sometimes","all_nighters_30d","nights/month",28,1.5,2.5459,0,0,0,2,10,2
+"caffeine_use","No","weekday_sleep_hrs","hours/night",20,6.55,1.1227,4,6,7,7,9,1
+"caffeine_use","Yes","weekday_sleep_hrs","hours/night",28,6.8036,1.3834,4,6,7,7.625,9,1.625
+"caffeine_use","No","weekend_sleep_hrs","hours/night",20,7.6,1.1192,5,7,8,8.125,9.5,1.125
+"caffeine_use","Yes","weekend_sleep_hrs","hours/night",28,8.0179,1.7664,5,7,8,9.25,11,2.25
+"caffeine_use","No","weekly_study_hrs","hours/week",20,17.05,9.7413,3,10,16,25.25,40,15.25
+"caffeine_use","Yes","weekly_study_hrs","hours/week",28,14,8.722,3,7.5,12.75,17.875,40,10.375
+"caffeine_use","No","cgpa","grade points",20,3.228,0.383,2.55,2.965,3.27,3.47,3.87,0.505
+"caffeine_use","Yes","cgpa","grade points",28,3.2329,0.2967,2.68,3.0325,3.16,3.4775,3.8,0.445
+"caffeine_use","No","all_nighters_30d","nights/month",20,1.65,2.7391,0,0,0,2,10,2
+"caffeine_use","Yes","all_nighters_30d","nights/month",28,1.2857,2.1406,0,0,0,2,8,2

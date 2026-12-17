@@ -1,0 +1,11 @@
+column_name,role,label,unit,min_val,max_val,allowed_values,required
+respondent_id,id,Respondent ID,,NA,NA,,FALSE
+is_tc1l,eligibility,CDS6224 TC1L Enrollment,,NA,NA,Yes|No,TRUE
+weekday_sleep_hrs,numerical,Average Weekday Sleep Duration,hours/night,0,16,,TRUE
+weekend_sleep_hrs,numerical,Average Weekend Sleep Duration,hours/night,0,16,,TRUE
+weekly_study_hrs,numerical,Weekly Self-Study Hours,hours/week,0,100,,TRUE
+cgpa,numerical,Current Cumulative GPA (CGPA),grade points,0,4,,TRUE
+all_nighters_30d,numerical,Short-Sleep Nights (<4h) in Past 30 Days,nights/month,0,30,,TRUE
+bedtime_group,categorical,Typical Weekday Bedtime,,NA,NA,Before 12:00 AM|12:00 AM - 2:00 AM|After 2:00 AM,TRUE
+daytime_sleepiness,categorical,Daytime Sleepiness Affecting Class Concentration,,NA,NA,Rarely or Never|Sometimes|Often or Always,TRUE
+caffeine_use,categorical,Caffeine Use >=3 Days (Past 7d) for Study/Classes,,NA,NA,Yes|No,TRUE

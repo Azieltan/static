@@ -1,0 +1,11 @@
+"Var_X","Var_Y","n","Pearson_r","Pearson_p","Spearman_rho"
+"weekday_sleep_hrs","weekend_sleep_hrs",48,0.7115,0,0.6878
+"weekday_sleep_hrs","weekly_study_hrs",48,0.0217,0.8838,0.0255
+"weekday_sleep_hrs","cgpa",48,0.0749,0.613,0.0421
+"weekday_sleep_hrs","all_nighters_30d",48,-0.3612,0.0117,-0.4575
+"weekend_sleep_hrs","weekly_study_hrs",48,0.2138,0.1445,0.1411
+"weekend_sleep_hrs","cgpa",48,0.0307,0.8361,0.0559
+"weekend_sleep_hrs","all_nighters_30d",48,-0.3915,0.0059,-0.4438
+"weekly_study_hrs","cgpa",48,0.1626,0.2694,0.1216
+"weekly_study_hrs","all_nighters_30d",48,-0.1084,0.4634,-0.0549
+"cgpa","all_nighters_30d",48,-0.1126,0.4461,-0.1746

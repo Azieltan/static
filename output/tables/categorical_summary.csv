@@ -1,0 +1,9 @@
+"Variable","Label","Category","Count","Percent","Cumulative_Percent"
+"bedtime_group","Typical Weekday Bedtime","12:00 AM - 2:00 AM",26,54.17,54.17
+"bedtime_group","Typical Weekday Bedtime","Before 12:00 AM",12,25,79.17
+"bedtime_group","Typical Weekday Bedtime","After 2:00 AM",10,20.83,100
+"daytime_sleepiness","Daytime Sleepiness Affecting Class Concentration","Sometimes",28,58.33,58.33
+"daytime_sleepiness","Daytime Sleepiness Affecting Class Concentration","Often or Always",10,20.83,79.16
+"daytime_sleepiness","Daytime Sleepiness Affecting Class Concentration","Rarely or Never",10,20.83,99.99
+"caffeine_use","Caffeine Use >=3 Days (Past 7d) for Study/Classes","Yes",28,58.33,58.33
+"caffeine_use","Caffeine Use >=3 Days (Past 7d) for Study/Classes","No",20,41.67,100

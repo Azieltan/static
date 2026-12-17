@@ -1,0 +1,6 @@
+"Variable","Label","Unit","n","Missing","Mean","SD","Variance","Min","Q1","Median","Q3","Max","IQR","Range","Skewness","Lower_Fence","Upper_Fence","Outlier_Count","Outlier_IDs","Shapiro_W","Shapiro_p"
+"weekday_sleep_hrs","Average Weekday Sleep Duration","hours/night",48,0,6.6979,1.2747,1.6249,4,6,7,7.125,9,1.125,5,-0.0626,4.3125,8.8125,7,"R004; R005; R014; R016; R020; R024; R043",0.9422,0.0197
+"weekend_sleep_hrs","Average Weekend Sleep Duration","hours/night",48,0,7.8438,1.5304,2.3421,5,7,8,8.625,11,1.625,6,0.2069,4.5625,11.0625,0,"None",0.9555,0.0662
+"weekly_study_hrs","Weekly Self-Study Hours","hours/week",48,0,15.2708,9.1854,84.3719,3,8.875,13.75,21,40,12.125,37,0.7863,-9.3125,39.1875,2,"R006; R041",0.9334,0.0091
+"cgpa","Current Cumulative GPA (CGPA)","grade points",48,0,3.2308,0.3315,0.1099,2.55,3.0075,3.19,3.4775,3.87,0.47,1.32,0.1272,2.3025,4.1825,0,"None",0.9815,0.6426
+"all_nighters_30d","Short-Sleep Nights (<4h) in Past 30 Days","nights/month",48,0,1.4375,2.3871,5.6981,0,0,0,2,10,2,10,2.0395,-3,5,5,"R008; R009; R011; R029; R035",0.6661,0
